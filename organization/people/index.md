@@ -16,7 +16,7 @@ metadata-files:
 
 ::: columns
 ::: column
-![](/images/people/maria-siggaard.jpeg){.profile-pic
+![](/images/people/niels-jessen.jpeg){.profile-pic
 fig-alt="Profile picture of Niels Jessen"}
 
 Niels Jessen
@@ -29,7 +29,7 @@ Niels Jessen
 :::
 
 ::: column
-![](/images/people/julie-katholm-knudsen.jpeg){.profile-pic
+![](/images/people/henriette-kristoffersen.jpeg){.profile-pic
 fig-alt="Profile picture of Henriette Kristoffersen"}
 
 Henriette Kristoffersen
@@ -61,8 +61,8 @@ Maria Siggaard
 :::
 
 ::: column
-![](/images/people/julie-katholm-knudsen.jpeg){.profile-pic
-fig-alt="Profile picture of Julie Marie Katholm Knudsen"}
+![](/images/people/karin-ørbæk-kristensen.jpeg){.profile-pic
+fig-alt="Profile picture of Karin Ørbæk Kristensen"}
 
 Karin Ørbæk Kristensen
 
@@ -128,15 +128,14 @@ Helle Thomassen Bonnesen
 
     -   Telephone: 4049 8357
     -   Email: [hellbonn\@rm.dk](mailto:hellbonn@rm.dk){.email}
-    -   Tasks: Administration of research founding related to RM/Steno
-        Trails
+    -   Tasks: Administration of research founding related to RM/Steno Trails
 :::
 :::
 
 ::: columns
 ::: column
 ![](/images/people/charlotte-rosholm.jpeg){.profile-pic
-fig-alt="Profile picture of Charlotte Gimbel Rosholm"}
+fig-alt="Profile picture of Brigitte Kjær"}
 
 Brigitte Kjær
 
@@ -147,8 +146,8 @@ Brigitte Kjær
     -   Tasks: Onboarding, finance tasks, event support e.g. Research Retreat, IT-support (RM), go-to person for researchers
 :::
 ::: column
-![](/images/people/helle-thomassen-bonnesen.jpeg){.profile-pic
-fig-alt="Profile picture of Helle Thomassen Bonnesen"}
+![](/images/people/berit-rungø.jpeg){.profile-pic
+fig-alt="Profile picture of Berit Rungø"}
 
 Berit Rungø
 
