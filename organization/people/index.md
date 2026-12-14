@@ -12,7 +12,38 @@ metadata-files:
   - ../../_affiliations.yml
 ---
 
-## SDCA research administrative team
+## SDCA Research Management
+
+::: columns
+::: column
+![](/images/people/maria-siggaard.jpeg){.profile-pic
+fig-alt="Profile picture of Niels Jessen"}
+
+Niels Jessen
+
+:   Head of Research
+
+    -   Telephone:
+    -   Email: [niels.jessen@biomed.au.dk](mailto:niels.jessen@biomed.au.dk){.email}
+    -   Telephone: 2859 6352
+:::
+
+::: column
+![](/images/people/julie-katholm-knudsen.jpeg){.profile-pic
+fig-alt="Profile picture of Henriette Kristoffersen"}
+
+Henriette Kristoffersen
+
+:   Head Nurse
+
+    -   Email: [henrikis@rm.dk](mailto:henrikis@rm.dk){.email}
+    -   Telephone: 2029 0643
+    -   Tasks: Personnel management SDCA/M-laboratory and Steno Trials, The staff's contact person within the Research area, Coordination of the research area within Steno Diabetes Center Aarhus
+
+:::
+:::
+
+## SDCA Research Administrative team
 
 ::: columns
 ::: column
@@ -21,7 +52,7 @@ fig-alt="Profile picture of Maria Siggaard"}
 
 Maria Siggaard
 
-:   Research secretary and PA for Head of research, Niels Jessen
+:   Research secretary and PA for Head of Research, Niels Jessen
 
     -   Telephone: 2370 7062
     -   Email: [marsig\@rm.dk](mailto:marsig@rm.dk){.email}
@@ -29,6 +60,22 @@ Maria Siggaard
         the research area across SDCA, HR
 :::
 
+::: column
+![](/images/people/julie-katholm-knudsen.jpeg){.profile-pic
+fig-alt="Profile picture of Julie Marie Katholm Knudsen"}
+
+Karin Ørbæk Kristensen
+
+:   Research Administrative Coordinator
+
+    -   Telephone: 
+    -   Email:
+        [karin@clin.au.dk](mailto:karin@clin.au.dk){.email}
+    -   Tasks: coordination of research administrative activities, strategic support to the Research Management on financial management, organisational development, collaborations, and administrative process improvement
+:::
+:::
+
+::: columns
 ::: column
 ![](/images/people/julie-katholm-knudsen.jpeg){.profile-pic
 fig-alt="Profile picture of Julie Marie Katholm Knudsen"}
@@ -42,6 +89,18 @@ Julie Marie Katholm Knudsen
         [Julie.Knudsen\@rm.dk](mailto:Julie.Knudsen@rm.dk){.email}
     -   Tasks: Events, IT-support (RM), Github, Research Fish
 :::
+::: column
+![](/images/people/charlotte-rosholm.jpeg){.profile-pic
+fig-alt="Profile picture of Charlotte Gimbel Rosholm"}
+
+Charlotte Gimbel Rosholm
+
+:   Research administrator
+
+    -   Telephone: 9352 2568
+    -   Email: [cro\@clin.au.dk](mailto:cro@clin.au.dk){.email}
+    -   Tasks: Administration of research founding related to RM and AU
+:::
 :::
 
 ::: columns
@@ -51,10 +110,10 @@ fig-alt="Profile picture of Gitte Schneider"}
 
 Gitte Schneider
 
-:   Research secretary
+:   Research secretary and PA for Head Nurse, Henriette Kristoffersen
 
-    -   Telephone: 
-    -   Email:
+    -   Telephone: 6120 0257
+    -   Email: 
         [GISCHN\@rm.dk](mailto:GISCHN@rm.dk){.email}
     -   Tasks: Onboarding PhD Students, Purchase of Equipment, events
 :::
@@ -79,14 +138,25 @@ Helle Thomassen Bonnesen
 ![](/images/people/charlotte-rosholm.jpeg){.profile-pic
 fig-alt="Profile picture of Charlotte Gimbel Rosholm"}
 
-Charlotte Gimbel Rosholm
+Brigitte Kjær
 
-:   Research administrator
+:   Secretary and PA for the Head of Innovation, Katrine Lindgaard and the Head of Administration, Maiken Hjortbak
 
-    -   Telephone: 9352 2568
-    -   Email: [cro\@clin.au.dk](mailto:cro@clin.au.dk){.email}
-    -   Tasks: Administration of research founding related to RM and AU
+    -   Telephone: 2174 9262
+    -   Email: [brkjae@rm.dk ](mailto:brkjae@rm.dk){.email}
+    -   Tasks: Onboarding, finance tasks, event support e.g. Research Retreat, IT-support (RM), go-to person for researchers
 :::
+::: column
+![](/images/people/helle-thomassen-bonnesen.jpeg){.profile-pic
+fig-alt="Profile picture of Helle Thomassen Bonnesen"}
+
+Berit Rungø
+
+:   Project secretary
+
+    -   Telephone: 9350 8212
+    -   Email: [br@clin.au.dk](mailto:br@clin.au.dk){.email}
+    -   Tasks: Administration of the ON LiMiT project
 
 :::
 :::
