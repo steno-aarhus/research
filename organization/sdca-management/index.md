@@ -1,18 +1,12 @@
 ---
 title: "SDCA management structure"
-description: |
-  Structure of the management team at SDCA
+description: Structure of the management team at SDCA
+date: "2026-12-14"
+# Update this whenever a change has been made.
+# date-modified: ""
 author:
     # Order alphabetical by last name
-  - name: Daniel B. Ibsen
-    affiliations: 
-      - ref: sdca
-      - ref: ph-au
-  - name: Luke W. Johnston
-    affiliations: 
-      - ref: sdca
-      - ref: clin-au
-  - name: Tinne Laurberg
+  - name: Julie Knudsen
     affiliations: 
       - ref: sdca
 metadata-files: 
