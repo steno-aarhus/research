@@ -37,7 +37,7 @@ Henriette Kristoffersen
 
     -   Email: [henrikis@rm.dk](mailto:henrikis@rm.dk){.email}
     -   Telephone: 2029 0643
-    -   Tasks: Personnel management SDCA/M-laboratory and Steno Trials, The staff's contact person within the Research area, Coordination of the research area within Steno Diabetes Center Aarhus
+    -   Tasks: Personnel management (SDCA M-laboratory and Steno Trials), The staff's contact person within the Research area, Coordination of the research area within Steno Diabetes Center Aarhus
 
 :::
 :::
@@ -114,7 +114,7 @@ Gitte Schneider
     -   Telephone: 6120 0257
     -   Email: 
         [GISCHN\@rm.dk](mailto:GISCHN@rm.dk){.email}
-    -   Tasks: Onboarding PhD Students, Purchase of Equipment, events
+    -   Tasks: Onboarding, go-to person for PhD Students, Purchase of Equipment, event support, finance tasks
 :::
 
 ::: column
