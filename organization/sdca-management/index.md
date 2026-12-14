@@ -1,7 +1,6 @@
 ---
 title: "SDCA management structure"
 description: Structure of the management team at SDCA
-date: "2026-12-14"
 # Update this whenever a change has been made.
 # date-modified: ""
 author:
