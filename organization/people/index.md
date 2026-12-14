@@ -134,7 +134,7 @@ Helle Thomassen Bonnesen
 
 ::: columns
 ::: column
-![](/images/people/charlotte-rosholm.jpeg){.profile-pic
+![](/images/people/brigitte-kjær.jpeg){.profile-pic
 fig-alt="Profile picture of Brigitte Kjær"}
 
 Brigitte Kjær
